@@ -130,7 +130,6 @@
     (ok true)
   )
 )
-
 ;; Employee management
 (define-public (add-employee 
   (employee principal) 
