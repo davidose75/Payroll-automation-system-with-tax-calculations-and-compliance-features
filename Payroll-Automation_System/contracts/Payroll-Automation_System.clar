@@ -92,7 +92,6 @@
     remaining-budget: uint
   }
 )
-
 ;; Initialize tax brackets
 (define-private (initialize-tax-brackets)
   (begin
