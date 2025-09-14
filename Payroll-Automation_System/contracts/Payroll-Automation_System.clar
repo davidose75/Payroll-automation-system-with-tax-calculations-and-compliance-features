@@ -203,7 +203,6 @@
     (ok true)
   )
 )
-
 ;; Payroll period management
 (define-public (create-payroll-period (start-timestamp uint) (end-timestamp uint))
   (begin
