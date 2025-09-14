@@ -83,7 +83,6 @@
     is-submitted: bool
   }
 )
-
 ;; Department budgets
 (define-map department-budgets
   (string-ascii 30)
