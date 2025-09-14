@@ -300,7 +300,6 @@
     )
   )
 )
-
 ;; Pay employee (simplified - in real implementation would transfer STX)
 (define-public (pay-employee (employee principal) (period uint))
   (begin
