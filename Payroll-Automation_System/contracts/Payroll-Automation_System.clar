@@ -252,7 +252,6 @@
     (/ (* gross-pay medicare-rate) u10000)
   )
 )
-
 ;; Process individual payroll
 (define-public (process-employee-payroll (employee principal) (period uint))
   (begin
