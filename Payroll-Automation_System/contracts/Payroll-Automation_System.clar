@@ -189,7 +189,6 @@
     )
   )
 )
-
 ;; Department budget management
 (define-public (set-department-budget (department (string-ascii 30)) (budget uint))
   (begin
