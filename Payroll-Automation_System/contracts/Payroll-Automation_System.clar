@@ -341,7 +341,6 @@
     )
   )
 )
-
 ;; Compliance and reporting
 (define-public (generate-compliance-report (period uint))
   (begin
