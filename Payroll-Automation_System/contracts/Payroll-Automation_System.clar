@@ -56,7 +56,6 @@
     employee-count: uint
   }
 )
-
 ;; Individual payroll records
 (define-map payroll-records
   {employee: principal, period: uint}
